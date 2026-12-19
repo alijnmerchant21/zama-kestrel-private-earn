@@ -1,0 +1,327 @@
+{
+  "version": 1,
+  "app": "kestrel-private-earn",
+  "chainId": 11155111,
+  "sdkVersion": "@zama-fhe/sdk 3.9.2",
+  "account": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+  "amount": "10000000",
+  "addresses": {
+    "mockUsdc": "0x9b5Cd13b8eFbB58Dc25A05CF411D8056058aDFfF",
+    "cUsdc": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+    "depositBatcher": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+    "redeemBatcher": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+    "cShare": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70"
+  },
+  "steps": [
+    {
+      "id": "mint",
+      "sender": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+      "senderRole": "you",
+      "txHash": "0x5f0ce28b81dfff6ff9e4bfb0efb48beb20526603ff34382b8ff3575d0b3903d9",
+      "blockNumber": "12368754",
+      "timestamp": 1797673428000,
+      "note": "Minted 10 test USDC.",
+      "values": []
+    },
+    {
+      "id": "approve",
+      "sender": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+      "senderRole": "you",
+      "txHash": "0x91e2d23a97df66249e17fe725a57d09f7b6be8cb498c301a50b0d3d73f578f1d",
+      "blockNumber": "12368756",
+      "timestamp": 1797673452000,
+      "note": "Allowance: 10 USDC to cUSDC.",
+      "values": []
+    },
+    {
+      "id": "wrap",
+      "sender": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+      "senderRole": "you",
+      "txHash": "0x8888e9271006722e9f16b02320222479a46e83def83360b1a515c4d0f4ed671a",
+      "blockNumber": "12368760",
+      "timestamp": 1797673512000,
+      "note": "Wrapped 10 USDC into cUSDC (public amount).",
+      "values": [
+        {
+          "name": "Your cUSDC balance",
+          "handle": "0x9d0d31ef86588ce4187e9b8d90dc905f8ddbca0e43ff0000000000aa36a70500",
+          "contract": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": true
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": false
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": false
+            }
+          ],
+          "publiclyDecryptable": false
+        }
+      ]
+    },
+    {
+      "id": "join",
+      "sender": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+      "senderRole": "you",
+      "txHash": "0xcd0a1ce473537a1d20d9d51e7f989b5af9cf2969547044a2d49edb0aa18af29d",
+      "blockNumber": "12368767",
+      "timestamp": 1797673596000,
+      "note": "Joined batch 2397. Amount encrypted in the browser.",
+      "values": [
+        {
+          "name": "Your deposit in batch 2397",
+          "handle": "0xbcceda98b6c521c8e0f069f7895b45b52ddf8eaf7dff0000000000aa36a70500",
+          "contract": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": false
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": true
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": false
+            }
+          ],
+          "publiclyDecryptable": false
+        }
+      ]
+    },
+    {
+      "id": "dispatch",
+      "sender": "0xA90b53dD02b09eb978764AC136A6C59326BF78B7",
+      "senderRole": "keeper",
+      "txHash": "0x01afa4ef91c044ea189bb25e594621ca8e56978f18dc198afeb56596c86234dc",
+      "blockNumber": "12368941",
+      "timestamp": 1797675900000,
+      "values": [
+        {
+          "name": "Batch 2397 total (all depositors)",
+          "handle": "0xa3b0ce95c4c3487b125a90092161f8ab9d0fd2f3e5ff0000000000aa36a70500",
+          "contract": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": false
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": true
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": true
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": false
+            }
+          ],
+          "publiclyDecryptable": true
+        }
+      ]
+    },
+    {
+      "id": "finalize",
+      "sender": "0x974b27af6914F9A5976c777d840ff5F406F3f828",
+      "senderRole": "keeper",
+      "txHash": "0x6480ad3942a8f1507760d49cbc7996d1756feb5810140c5eb3cb88b1a03676d8",
+      "blockNumber": "12368950",
+      "timestamp": 1797676020000,
+      "note": "Exchange rate frozen at 1 shares per cUSDC.",
+      "values": []
+    },
+    {
+      "id": "claim",
+      "sender": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+      "senderRole": "you",
+      "txHash": "0x6367bad02e7aec5e5d666aefcae2a4c06ae8d10e2a2f1d0f6c91ffb8909378cc",
+      "blockNumber": "12368955",
+      "timestamp": 1797676104000,
+      "values": [
+        {
+          "name": "Shares you received",
+          "handle": "0x03f36d968907e0e453c7106c3d91219fe9dd0ab4baff0000000000aa36a70500",
+          "contract": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": false
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": true
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": true
+            }
+          ],
+          "publiclyDecryptable": false
+        },
+        {
+          "name": "Your cShare balance",
+          "handle": "0x747a16e79e4d1894809062fbec6c807b94d96922f8ff0000000000aa36a70500",
+          "contract": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": false
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": false
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": true
+            }
+          ],
+          "publiclyDecryptable": false
+        }
+      ]
+    },
+    {
+      "id": "reveal",
+      "sender": "none",
+      "senderRole": "none",
+      "timestamp": 1797676118917,
+      "note": "Decrypted in this browser after one EIP-712 signature. No transaction.",
+      "values": [
+        {
+          "name": "Your deposit in batch 2397",
+          "handle": "0xbcceda98b6c521c8e0f069f7895b45b52ddf8eaf7dff0000000000aa36a70500",
+          "contract": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": false
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": true
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": false
+            }
+          ],
+          "publiclyDecryptable": false,
+          "cleartext": "10 cUSDC"
+        },
+        {
+          "name": "Your cShare balance",
+          "handle": "0x747a16e79e4d1894809062fbec6c807b94d96922f8ff0000000000aa36a70500",
+          "contract": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": false
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": false
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": true
+            }
+          ],
+          "publiclyDecryptable": false,
+          "cleartext": "10 cShare"
+        },
+        {
+          "name": "Your cUSDC balance",
+          "handle": "0x76804a66cc7dd9ca0605234160286617e4409f2c81ff0000000000aa36a70500",
+          "contract": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+          "acl": [
+            {
+              "label": "You (your wallet)",
+              "address": "0xB9C9bA6df77b20011AC0E1889A3b0CCeC606FF1b",
+              "allowed": true
+            },
+            {
+              "label": "cUSDC token",
+              "address": "0x7c5BF43B851c1dff1a4feE8dB225b87f2C223639",
+              "allowed": true
+            },
+            {
+              "label": "Deposit batcher",
+              "address": "0x5964855395836727Cf62E32d534B54Ccd855eB03",
+              "allowed": false
+            },
+            {
+              "label": "cShare token",
+              "address": "0x9A4Ae4951A756B4742ba3a330911af6c1502eA70",
+              "allowed": false
+            }
+          ],
+          "publiclyDecryptable": false,
+          "cleartext": "0 cUSDC"
+        }
+      ]
+    }
+  ],
+  "batchId": "2397",
+  "dispatchableAt": "1797675780"
+}
