@@ -99,7 +99,7 @@ export const STEPS: StepInfo[] = [
     visibility:
       "Public: a claim happened for your address. Encrypted: how many shares you received and your cShare balance.",
     decrypt:
-      "Only you (and the cShare contract, which needs it to move your balance) are in the ACL for your shares. You decrypt them with a permit, any time.",
+      "Your cShare balance: only you and the cShare contract are in its ACL. The amount of this one claim: you, the batcher that computed it, and cShare. You decrypt either with a permit, any time.",
     engineer:
       "batcher.claim(batchId, account): multiplies your encrypted deposit by the frozen rate (rounded down) and confidentially transfers cShare. Emits Claimed(batchId, account, euint64 amount).",
   },
